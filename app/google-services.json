@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "250985029798",
+    "project_id": "casaracsaofracisco",
+    "storage_bucket": "casaracsaofracisco.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:250985029798:android:247ead1eafe39fb42d9467",
+        "android_client_info": {
+          "package_name": "com.example.casasaofracisco"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBTZMfp_2QxeDYnQd2ESHKYZiBxs2JFnDo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
