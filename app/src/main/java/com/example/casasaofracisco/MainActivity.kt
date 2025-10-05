@@ -16,9 +16,9 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
 import androidx.navigation.compose.rememberNavController
-import com.example.casasaofracisco.model.navigation.AppNavGraph
-import com.example.casasaofracisco.viewModel.splashScreen.SplashScreenViewModel
-import com.example.casasaofracisco.viewModel.ui.theme.CasaSaoFraciscoTheme
+import com.example.casasaofracisco.ui.theme.CasaSaoFraciscoTheme
+import com.example.casasaofracisco.viewModels.splashScreen.SplashScreenViewModel
+import com.example.casasaofracisco.views.navigation.AppNavGraph
 
 class MainActivity : ComponentActivity() {
 
